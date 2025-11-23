@@ -1,0 +1,21 @@
+import random as rd
+
+x = input("Hiii")
+
+print("sadly input doesnt work in here :< and u cant even put emoticons that have brackets")
+
+y = "awesome"
+
+
+
+print(y)
+
+print("the word awesome was actually a variable called Y")
+
+z = rd.randint(1,100)
+
+
+print(z)
+
+print("z is a random value between 1 and a 100 and suprisingly libraries work")
+print("i figured out that u can actually use emoticons that have brackets in them, last time i tried i just didnt close string :<)")
